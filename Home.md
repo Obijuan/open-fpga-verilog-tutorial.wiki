@@ -8,7 +8,7 @@ Tutorial para aprender a diseñar **sistemas digitales sintetizables** en FPGAs 
 * **Placa de desarrollo**: [iCEStick](http://www.latticesemi.com/icestick). Con la FPGA iCE40HX-1k de Lattice
 * **Simulador de Verilog**: [ícarus Verilog](http://iverilog.icarus.com/) 
 * **Visualizador de señales**: [Gtkwave](http://gtkwave.sourceforge.net/)
-* **Sintetizador**: [Yosys](http://www.clifford.at/yosys/) ([Repo en github](https://github.com/cliffordwolf/yosys))
+* **Sintetizador**: [Yosys](https://yosyshq.net/yosys/) ([Repo en github](https://github.com/YosysHQ/yosys))
 * **Place & route**: [Arachne-pnr](https://github.com/cseed/arachne-pnr) (en github)
 * **Utilidades y descarga en FPGA**: [Proyecto icestorm](http://www.clifford.at/icestorm/)
 
